@@ -12,6 +12,6 @@ let package = Package(
     dependencies: [
     ],
     targets: [
-        .binaryTarget(name: "VoximplantKitChat", url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-kit-chat/core/1.2.1/swiftpm/VoximplantKitChat.zip", checksum: "d9b3796e40f79823527e4b237058c720a22ee22a379258ab86fbc8a391488352"),
+        .binaryTarget(name: "VoximplantKitChat", url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-kit-chat/core/1.3.0/swiftpm/VoximplantKitChat.zip", checksum: "c44c796c4405d0747b1928f2928db00c079893de5f5c1b718ec4fb451c1680a3"),
     ]
 )
