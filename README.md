@@ -22,6 +22,6 @@ To add Voximplant Kit Chat iOS SDK as a dependency of your package, declare it i
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/voximplant/ios-kit-chat-sdk-releases.git", .upToNextMinor(from: "1.0.0"))
+    .package(url: "https://github.com/voximplant/ios-kit-chat-sdk-releases.git", .upToNextMinor(from: "1.4.0"))
 ]
 ```
